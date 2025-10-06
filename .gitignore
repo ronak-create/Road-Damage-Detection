@@ -2,6 +2,8 @@
 archive/
 dataset/
 RoadDamageDetector/
+test_images/
+test_video/
 
 # Ignore large model and scripts
 Hf_model.py
@@ -19,8 +21,3 @@ __pycache__/
 # Ignore temporary and system files
 *.DS_Store
 Thumbs.db
-
-# Ignore large videos
-test_video/video4.mp4
-test_video/output_detected/video4_detected.mp4
-test_video/output_detected/video5_detected.mp4
